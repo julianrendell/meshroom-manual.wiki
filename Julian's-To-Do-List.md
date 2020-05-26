@@ -1,6 +1,6 @@
 # Higher Priority (for the project...)
 
-* improve content order (at the moment I dump all the info I have into the existing document structure, but this should be improved. You could propose a better document structure
+* improve content order (at the moment I dump all the info I have into the existing document structure, but this should be improved. You could propose a better document structure)
 
 * 
 
