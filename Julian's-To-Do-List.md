@@ -2,6 +2,8 @@
 
 * improve content order (at the moment I dump all the info I have into the existing document structure, but this should be improved. You could propose a better document structure)
 
+* Proofreading is also welcome
+
 * 
 
 
@@ -25,3 +27,5 @@ https://peterfalkingham.com/2020/05/22/photogrammetry-does-shooting-raw-or-jpg-m
 * gentle intro to the pipeline stages, explanation of the processes at each stage. 
 
 Take a look at the open PullRequest in the official meshroom-manual Repository. I have added advanced descriptions to the nodes. Of course this could be simplified and generalized, maybe with a nice graph, for beginners.
+
+* if you are interested we could write scripts from the documentation and produce some video tutorials
