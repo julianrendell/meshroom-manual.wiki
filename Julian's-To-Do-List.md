@@ -29,3 +29,7 @@ https://peterfalkingham.com/2020/05/22/photogrammetry-does-shooting-raw-or-jpg-m
 Take a look at the open PullRequest in the official meshroom-manual Repository. I have added advanced descriptions to the nodes. Of course this could be simplified and generalized, maybe with a nice graph, for beginners.
 
 * if you are interested we could write scripts from the documentation and produce some video tutorials
+
+
+---
+Why are we using restructured text? Because it has more features than simple markdown. Like referencing, footnotes, formatted "note" boxes,... Those features are not fully utilized yet, but it is on the to do list.
